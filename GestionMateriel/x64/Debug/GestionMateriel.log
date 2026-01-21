@@ -1,0 +1,127 @@
+﻿  Ecran.cpp
+  GestionMateriel.cpp
+  Inventaire.cpp
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Materiel.h(3,7): error C2011: 'Materiel': 'class' type redefinition
+  (compiling source file 'GestionMateriel.cpp')
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Materiel.h(3,7):
+      see declaration of 'Materiel'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\PosteDeTravail.h(6,31): error C2504: 'Materiel': base class undefined
+  (compiling source file 'GestionMateriel.cpp')
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\PosteDeTravail.h(17,17): error C3668: 'PosteDeTravail::afficher': method with override specifier 'override' did not override any base class methods
+  (compiling source file 'GestionMateriel.cpp')
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Ecran.h(6,22): error C2504: 'Materiel': base class undefined
+  (compiling source file 'GestionMateriel.cpp')
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Ecran.h(15,15): error C3668: 'Ecran::afficher': method with override specifier 'override' did not override any base class methods
+  (compiling source file 'GestionMateriel.cpp')
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\PetitMateriel.h(5,30): error C2504: 'Materiel': base class undefined
+  (compiling source file 'GestionMateriel.cpp')
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\PetitMateriel.h(10,15): error C3668: 'PetitMateriel::afficher': method with override specifier 'override' did not override any base class methods
+  (compiling source file 'GestionMateriel.cpp')
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(28,16): error C2664: 'void Inventaire::ajouterMateriel(Materiel *)': cannot convert argument 1 from 'PosteDeTravail *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(28,32):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(16,8):
+      see declaration of 'Inventaire::ajouterMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(28,16):
+      while trying to match the argument list '(PosteDeTravail *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(29,16): error C2664: 'void Inventaire::ajouterMateriel(Materiel *)': cannot convert argument 1 from 'PosteDeTravail *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(29,32):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(16,8):
+      see declaration of 'Inventaire::ajouterMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(29,16):
+      while trying to match the argument list '(PosteDeTravail *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(30,16): error C2664: 'void Inventaire::ajouterMateriel(Materiel *)': cannot convert argument 1 from 'Ecran *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(30,32):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(16,8):
+      see declaration of 'Inventaire::ajouterMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(30,16):
+      while trying to match the argument list '(Ecran *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(31,16): error C2664: 'void Inventaire::ajouterMateriel(Materiel *)': cannot convert argument 1 from 'Ecran *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(31,32):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(16,8):
+      see declaration of 'Inventaire::ajouterMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(31,16):
+      while trying to match the argument list '(Ecran *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(32,16): error C2664: 'void Inventaire::ajouterMateriel(Materiel *)': cannot convert argument 1 from 'PetitMateriel *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(32,32):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(16,8):
+      see declaration of 'Inventaire::ajouterMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(32,16):
+      while trying to match the argument list '(PetitMateriel *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(33,16): error C2664: 'void Inventaire::ajouterMateriel(Materiel *)': cannot convert argument 1 from 'PetitMateriel *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(33,32):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(16,8):
+      see declaration of 'Inventaire::ajouterMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(33,16):
+      while trying to match the argument list '(PetitMateriel *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(35,16): error C2664: 'Materiel *Inventaire::placerMateriel(Materiel *,Salle *)': cannot convert argument 1 from 'PosteDeTravail *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(35,31):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(22,13):
+      see declaration of 'Inventaire::placerMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(35,16):
+      while trying to match the argument list '(PosteDeTravail *, Salle *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(36,16): error C2664: 'Materiel *Inventaire::placerMateriel(Materiel *,Salle *)': cannot convert argument 1 from 'PosteDeTravail *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(36,31):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(22,13):
+      see declaration of 'Inventaire::placerMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(36,16):
+      while trying to match the argument list '(PosteDeTravail *, Salle *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(37,16): error C2664: 'Materiel *Inventaire::placerMateriel(Materiel *,Salle *)': cannot convert argument 1 from 'Ecran *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(37,31):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(22,13):
+      see declaration of 'Inventaire::placerMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(37,16):
+      while trying to match the argument list '(Ecran *, Salle *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(38,16): error C2664: 'Materiel *Inventaire::placerMateriel(Materiel *,Salle *)': cannot convert argument 1 from 'Ecran *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(38,31):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(22,13):
+      see declaration of 'Inventaire::placerMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(38,16):
+      while trying to match the argument list '(Ecran *, Salle *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(39,16): error C2664: 'Materiel *Inventaire::placerMateriel(Materiel *,Salle *)': cannot convert argument 1 from 'PetitMateriel *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(39,31):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(22,13):
+      see declaration of 'Inventaire::placerMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(39,16):
+      while trying to match the argument list '(PetitMateriel *, Salle *)'
+  
+C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(40,16): error C2664: 'Materiel *Inventaire::placerMateriel(Materiel *,Salle *)': cannot convert argument 1 from 'PetitMateriel *' to 'Materiel *'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(40,31):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\Inventaire.h(22,13):
+      see declaration of 'Inventaire::placerMateriel'
+      C:\Users\Administrator\Desktop\UNIVERSITES\2-MODULE 2 Prog C C++\TP\ExerciceSupp\GestionMateriel\GestionMateriel.cpp(40,16):
+      while trying to match the argument list '(PetitMateriel *, Salle *)'
+  
+  Materiel.cpp
+  PetitMateriel.cpp
+  PosteDeTravail.cpp
+  Salle.cpp
+  Generating Code...
